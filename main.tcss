@@ -1,0 +1,21 @@
+/*
+Author: Mele Nicolo' Emanuele
+Date: 2026-06-28
+License: MIT
+Description: Stylesheet defining the calculator display and the five-column
+keypad grid layout used by the Textual application.
+*/
+
+Display {
+    height: 20%;
+}
+
+#display {
+    text-align: right;
+}
+
+Keypad {
+    layout: grid;
+    grid-size: 4;
+    height:80%;
+}
